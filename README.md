@@ -23,60 +23,69 @@ I value readable code, clear boundaries, measurable performance, and systems tha
 
 ## Engineering Stack
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,bash&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,javascript,typescript,bash&theme=dark" />
 </p>
 
 ### Backend Engineering
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,django,flask&theme=dark" />
+<img src="https://skillicons.dev/icons?i=fastapi,django,flask&theme=dark" />
 </p>
-
 <p>
-  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST%20API-222222?style=flat-square" />
-  <img src="https://img.shields.io/badge/Async%20Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/WebSockets-222222?style=flat-square" />
+<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" />
+<img src="https://img.shields.io/badge/REST_API-222222?style=flat-square" />
+<img src="https://img.shields.io/badge/Async_Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/WebSockets-222222?style=flat-square" />
 </p>
 
 ### Databases & Messaging
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,sqlite&theme=dark" />
+<img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,sqlite&theme=dark" />
 </p>
 <p>
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" />
-  <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" />
+<img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" />
+<img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" />
 </p>
 
 ### Frontend & Web
 <p>
-  <img src="https://skillicons.dev/icons?i=nextjs,vue,html,css,tailwind&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nextjs,vue,html,css,tailwind&theme=dark" />
 </p>
+
+</td>
+<td width="50%" valign="top">
 
 ### Infrastructure & DevOps
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,nginx,linux,git,github,githubactions&theme=dark" />
+<img src="https://skillicons.dev/icons?i=docker,nginx,linux,git,github,githubactions&theme=dark" />
 </p>
 
 ### Security & Networking
 <p>
-  <img src="https://skillicons.dev/icons?i=kali&theme=dark" />
+<img src="https://skillicons.dev/icons?i=kali&theme=dark" />
 </p>
 <p>
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nmap-214478?style=flat-square" />
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square" />
-  <img src="https://img.shields.io/badge/CTF%20%26%20HTB-111111?style=flat-square" />
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
+<img src="https://img.shields.io/badge/Nmap-214478?style=flat-square" />
+<img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square" />
+<img src="https://img.shields.io/badge/CTF_HTB-111111?style=flat-square" />
 </p>
 
 ### Authentication & Security Architecture
 <p>
-  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
-  <img src="https://img.shields.io/badge/OAuth2-3C873A?style=flat-square" />
-  <img src="https://img.shields.io/badge/RBAC-222222?style=flat-square" />
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+<img src="https://img.shields.io/badge/OAuth2-3C873A?style=flat-square" />
+<img src="https://img.shields.io/badge/RBAC-222222?style=flat-square" />
 </p>
 
+</td>
+</tr>
+</table>
 
 ## 🟢 GitHub Activity
 
