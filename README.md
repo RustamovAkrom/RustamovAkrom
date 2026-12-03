@@ -1,88 +1,109 @@
 <!--
   AKROM.DEV — GitHub profile
-  Visual system: Matrix green / terminal black / skull-mask identity
+  Direction: editorial / graphite / restrained electric blue
 -->
 
-<p align="center">
-  <img src="images/profile/hero.png" width="100%" alt="AKROM.DEV — Build / Break / Secure" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://akrom-rustamov.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-AKROM.DEV-39E879?style=flat-square&labelColor=071009" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/akrom-rustamov-255b372b7"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-39E879?style=flat-square&labelColor=071009&logo=linkedin&logoColor=39E879" alt="LinkedIn" /></a>
-  <a href="https://github.com/RustamovAkrom"><img src="https://img.shields.io/badge/GITHUB-RUSTAMOVAKROM-39E879?style=flat-square&labelColor=071009&logo=github&logoColor=39E879" alt="GitHub" /></a>
-</p>
+# AKROM.DEV
 
-<p align="center"><code>PYTHON BACKEND DEVELOPER</code> · <code>CYBERSECURITY STUDENT</code> · <code>SYSTEMS BUILDER</code></p>
+**Python Backend Developer · Cybersecurity**
 
----
+Designing reliable software. Understanding how systems break. Building better ones.
 
-<p align="center"><img src="images/profile/backend.png" width="100%" alt="Backend engineering" /></p>
+[Portfolio](https://akrom-rustamov.vercel.app) · [LinkedIn](https://www.linkedin.com/in/akrom-rustamov-255b372b7) · [Telegram](https://t.me/Akrom_Rustamov)
 
-I build backend systems with a focus on clear architecture, reliable APIs, asynchronous workloads, and data-intensive services.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=2&section=header" width="100%" alt="" />
 
-**Core stack**
+</div>
+
+## Profile
+
+I'm a Python backend developer interested in the engineering behind dependable services: API design, asynchronous workloads, data systems, and infrastructure.
+
+Alongside backend engineering, I study cybersecurity through practical labs, network analysis, web security, and digital forensics.
+
+I value readable code, clear boundaries, measurable performance, and systems that remain maintainable as they grow.
+
+## What I'm building
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/RustamovAkrom">01 / JARVIS</a></h3>
+      A modular local assistant focused on extensibility, plugin execution, automation, connected applications, and desktop integration.
+      <br/><br/>
+      <sub>Python · Plugins · Automation · Integrations</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://akrom-rustamov.vercel.app">02 / AKROM.DEV</a></h3>
+      A personal developer platform for presenting projects, technical notes, experiments, and research.
+      <br/><br/>
+      <sub>Web · Engineering · Research · Labs</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 / Network Intelligence</h3>
+      Experiments in network traffic inspection, protocol analysis, and security-focused observability.
+      <br/><br/>
+      <sub>Wireshark · PyShark · Python · Networking</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 / Security Labs</h3>
+      Hands-on learning through CTF environments, Linux tooling, web security exercises, and forensic investigation.
+      <br/><br/>
+      <sub>Linux · Nmap · Burp Suite · Digital Forensics</sub>
+    </td>
+  </tr>
+</table>
+
+## Engineering stack
+
+**Backend & API**
 
 <p>
-  <img src="https://img.shields.io/badge/Python-071009?style=flat-square&logo=python&logoColor=39E879" />
-  <img src="https://img.shields.io/badge/FastAPI-071009?style=flat-square&logo=fastapi&logoColor=39E879" />
-  <img src="https://img.shields.io/badge/Django-071009?style=flat-square&logo=django&logoColor=39E879" />
-  <img src="https://img.shields.io/badge/PostgreSQL-071009?style=flat-square&logo=postgresql&logoColor=39E879" />
-  <img src="https://img.shields.io/badge/Redis-071009?style=flat-square&logo=redis&logoColor=39E879" />
-  <img src="https://img.shields.io/badge/RabbitMQ-071009?style=flat-square&logo=rabbitmq&logoColor=39E879" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-071009?style=flat-square&logo=sqlalchemy&logoColor=39E879" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,django,postgres,redis,rabbitmq, sqlalchemy&theme=dark" alt="Backend stack" />
 </p>
 
----
-
-<p align="center"><img src="images/profile/security.png" width="100%" alt="Cybersecurity" /></p>
-
-I study how systems fail, how vulnerabilities are discovered, and how infrastructure can be made more resilient. My hands-on learning includes Linux environments, network analysis, web security, CTF labs, and digital forensics.
-
-**Security toolkit**
+**Infrastructure & tooling**
 
 <p>
-  <img src="https://img.shields.io/badge/Linux-071009?style=flat-square&logo=linux&logoColor=39E879" />
-  <img src="https://img.shields.io/badge/Kali_Linux-071009?style=flat-square&logo=kalilinux&logoColor=39E879" />
-  <img src="https://img.shields.io/badge/Wireshark-071009?style=flat-square&logo=wireshark&logoColor=39E879" />
-  <img src="https://img.shields.io/badge/Nmap-071009?style=flat-square&logoColor=39E879" />
-  <img src="https://img.shields.io/badge/Burp_Suite-071009?style=flat-square&logo=burpsuite&logoColor=39E879" />
-  <img src="https://img.shields.io/badge/CTF_Labs-071009?style=flat-square&logo=hackthebox&logoColor=39E879" />
+  <img src="https://skillicons.dev/icons?i=docker,nginx,linux,bash,git,github,githubactions&theme=dark" alt="Infrastructure stack" />
 </p>
 
----
+**Security & systems**
 
-<p align="center"><img src="images/profile/infra.png" width="100%" alt="Infrastructure and tooling" /></p>
-
-| Area | Tools and technologies |
-|:--|:--|
-| **Runtime & APIs** | Python, FastAPI, Django, REST, WebSocket |
-| **Data & messaging** | PostgreSQL, Redis, RabbitMQ, Celery |
-| **Infrastructure** | Docker, Nginx, Linux, GitHub Actions |
-| **Engineering** | Async Python, SQLAlchemy, JWT, OAuth2, RBAC |
-
----
-
-<p align="center"><img src="images/profile/projects.png" width="100%" alt="Selected projects" /></p>
-
-| Project | Focus |
-|:--|:--|
-| **JARVIS** | Modular local assistant, plugin runtime, automation, connected apps, and system integrations |
-| **AKROM.DEV** | Personal developer platform for projects, technical writing, labs, and research |
-| **Network Intelligence** | Network traffic analysis and security-oriented observability experiments |
-
-<p align="center"><a href="https://github.com/RustamovAkrom?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-39E879?style=for-the-badge&labelColor=071009" alt="Explore repositories" /></a></p>
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RustamovAkrom&show_icons=true&hide_border=true&bg_color=071009&title_color=39E879&text_color=C8D8CC&icon_color=39E879" height="160" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RustamovAkrom&layout=compact&hide_border=true&bg_color=071009&title_color=39E879&text_color=C8D8CC" height="160" alt="Most used languages" />
+<p>
+  <img src="https://skillicons.dev/icons?i=kali, wireshark&theme=dark" alt="Security tools" />
 </p>
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com?user=RustamovAkrom&hide_border=true&background=071009&stroke=1B3D27&ring=39E879&fire=39E879&currStreakLabel=39E879&sideLabels=C8D8CC&dates=789481" width="72%" alt="Contribution streak" /></p>
-<p align="center"><img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution activity" /></p>
+
+## Current focus
+
+- Building production-oriented Python services with FastAPI and Django.
+- Improving database access patterns, async execution, and background processing.
+- Designing maintainable plugin and integration architectures.
+- Practicing network analysis, web security, and digital forensics.
+
+## GitHub activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RustamovAkrom&show_icons=true&hide_border=true&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9&icon_color=79C0FF" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RustamovAkrom&layout=compact&hide_border=true&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9" alt="Most used languages" />
+</div>
+
+<div align="center">
+  <img width="75%" src="https://github-readme-streak-stats.herokuapp.com?user=RustamovAkrom&hide_border=true&background=0D1117&ring=79C0FF&fire=79C0FF&currStreakLabel=79C0FF&sideLabels=C9D1D9&dates=8B949E" alt="Contribution streak" />
+</div>
 
 ---
 
-<p align="center"><a href="https://akrom-rustamov.vercel.app">PORTFOLIO</a> · <a href="https://www.linkedin.com/in/akrom-rustamov-255b372b7">LINKEDIN</a> · <a href="https://t.me/Akrom_Rustamov">TELEGRAM</a></p>
-<p align="center"><sub><code>ACCESS GRANTED</code> — Designed and maintained by Akrom Rustamov</sub></p>
+<div align="center">
+
+**BUILD WITH INTENT. BREAK WITH CURIOSITY. SECURE BY DESIGN.**
+
+[Website](https://akrom-rustamov.vercel.app) · [GitHub](https://github.com/RustamovAkrom) · [LinkedIn](https://www.linkedin.com/in/akrom-rustamov-255b372b7) · [Telegram](https://t.me/Akrom_Rustamov)
+
+<sub>Akrom Rustamov · Tashkent, Uzbekistan</sub>
+
+</div>
